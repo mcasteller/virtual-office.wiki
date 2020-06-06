@@ -7,7 +7,8 @@ Welcome to the virtual-office wiki!
 ***
 
 Not logged in users
-**Welcome Page: **
+
+**Welcome Page:**
 * Header Title + banner picture
 * describe/how it works text product
 * show some banners with product features
